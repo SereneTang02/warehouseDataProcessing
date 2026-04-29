@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+.DS_Store
+Thumbs.db
+
+# generated outputs
+Activity/**/PValue/
+Activity/**/QQ/
+Activity/**/X2/
+Activity/**/*_scatter.png
+Activity/**/plot_summary.txt
